@@ -14,6 +14,10 @@ class ViewController: UIViewController {
     // Do any additional setup after loading the view.
   }
 
-
+  @IBAction func showTBC(_ sender: Any) {
+    let myTBC = MyTabBarController()
+    self.navigationController?.pushViewController(myTBC, animated: true)
+    self.navigationItem.hidesBackButton = true
+  }
 }
 
